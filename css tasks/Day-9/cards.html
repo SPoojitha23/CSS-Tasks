@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Cards Layout</title>
+<style>
+  /* * { box-sizing: border-box; } */
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 24px;
+    background: #f6f7f9;
+    color: #222;
+  }
+
+  h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 20px;
+  }
+
+  .container {
+    display: flex;            
+    flex-wrap: wrap;         
+    gap: 20px;               
+    justify-content: center; 
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .card {
+    background: #fff;
+    border: 1px solid #d1d6db;
+    width: 320px;          
+    min-width: 240px;       
+    padding: 16px;
+    margin: 0;               
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-shadow: 1px 1px 0 gray;
+    border-radius: 4px;
+  }
+
+  .card .top {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+
+  .icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 22px;
+    color: #fff;
+  }
+
+  .icon.stripe { background: #2b6cb0; }     
+  .icon.mail { background: #d69e2e; }
+  .icon.drop { background: #2b6cb0; }
+  .icon.shop { background: #04864b; }
+  .icon.atl  { background: #2b6ea3; }
+  .icon.sf   { background: #7b6ec8; } 
+
+  .title {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.1;
+  }
+
+  .subtitle {
+    font-size: 12px;
+    color: #5b6166;
+    margin-top: 4px;
+  }
+
+  .desc {
+    font-size: 13px;
+    color: #3b3f43;
+    line-height: 1.35;
+  }
+
+  .meta {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: #6a6f73;
+  }
+
+  .view {
+    text-decoration: none;
+    font-weight: 600;
+    color: #2b6cb0;
+  }
+
+  .rating {
+    font-size: 13px;
+    color: #f6b042;
+    letter-spacing: 1px;
+  }
+</style>
+</head>
+<body>
+
+<h1>Apps / Integrations</h1>
+
+<div class="container">
+  <div class="card">
+    <div class="top">
+      <div class="icon stripe">S</div>
+      <div>
+        <div class="title">Stripe</div>
+        <div class="subtitle">Payment Services</div>
+        <div class="rating">★★★★☆</div>
+      </div>
+    </div>
+    <div class="desc">
+      Get more control on your sales with stripe data loaded on our platform.
+    </div>
+    <div class="meta">
+      <div>installed 1,234 times</div>
+      <a class="view" href="#"><u>View</u></a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="top">
+      <div class="icon mail">M</div>
+      <div>
+        <div class="title">Mailchimp</div>
+        <div class="subtitle">Project Management</div>
+        <div class="rating">★★★★☆</div>
+      </div>
+    </div>
+    <div class="desc">
+      Capture and sync subscribers from your mailchimp platform to ours with ease.
+    </div>
+    <div class="meta">
+      <div>installed 1,234 times</div>
+      <a class="view" href="#"><u>View</u></a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="top">
+      <div class="icon drop">D</div>
+      <div>
+        <div class="title">Dropbox</div>
+        <div class="subtitle">File Management</div>
+        <div class="rating">★★★★☆</div>
+      </div>
+    </div>
+    <div class="desc">
+      Use dropbox to sync your photos to our platform and share it with others.
+    </div>
+    <div class="meta">
+      <div>installed 1,234 times</div>
+      <a class="view" href="#"><u>View</u></a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="top">
+      <div class="icon shop">Sh</div>
+      <div>
+        <div class="title">Shopify</div>
+        <div class="subtitle">Ecommerce</div>
+        <div class="rating">★★★★☆</div>
+      </div>
+    </div>
+    <div class="desc">
+      Sell your items with ease with hosting any website with our free platform.
+    </div>
+    <div class="meta">
+      <div>installed 1,234 times</div>
+      <a class="view" href="#"><u>View</u></a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="top">
+      <div class="icon atl">A</div>
+      <div>
+        <div class="title">Atlassian</div>
+        <div class="subtitle">Project Management</div>
+        <div class="rating">★★★★☆</div>
+      </div>
+    </div>
+    <div class="desc">
+      Developing products for developers, project managers and architects.
+    </div>
+    <div class="meta">
+      <div>installed 345 times</div>
+      <a class="view" href="#"><u>View</u></a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="top">
+      <div class="icon sf">SF</div>
+      <div>
+        <div class="title">Salesforce</div>
+        <div class="subtitle">Project Management</div>
+        <div class="rating">★★★★☆</div>
+      </div>
+    </div>
+    <div class="desc">
+      Developing products for developers, project managers and architects.
+    </div>
+    <div class="meta">
+      <div>installed 345 times</div>
+      <a class="view" href="#"><u>View</u></a>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

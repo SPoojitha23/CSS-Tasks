@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Preview</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <style>
+        /* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #0f0f17;
+  overflow-x: hidden;
+}
+
+/* Grainy Background */
+.bg {
+  width: 100%;
+  height: 100vh;
+  background: radial-gradient(circle at top, #1b1b2e, #0d0d14);
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: -2;
+}
+
+/* Title */
+.title {
+  color: white;
+  font-size: 3rem;
+  font-weight: 700;
+  text-align: left;
+  margin: 80px 120px;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Arrow */
+.arrow {
+  width: 120px;
+  height: 120px;
+  border: 4px solid white;
+  border-bottom: transparent;
+  border-left: transparent;
+  border-radius: 50%;
+  position: absolute;
+  left: 260px;
+  top: 160px;
+  transform: rotate(40deg);
+  animation: drawArrow 1.6s ease forwards;
+}
+
+@keyframes drawArrow {
+  from { opacity: 0; transform: scale(0.2) rotate(40deg); }
+  to { opacity: 1; transform: scale(1) rotate(40deg); }
+}
+
+/* Mockup Frame */
+.mockup {
+  width: 900px;
+  margin: auto;
+  margin-top: 10px;
+  padding: 20px;
+  border-radius: 25px;
+  border: 5px solid rgba(255,255,255,0.4);
+  box-shadow: 0 0 30px rgba(136, 72, 255, 0.4);
+  animation: fadeUp 1.4s ease-in-out;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Screen (Inner Purple) */
+.screen {
+  background: linear-gradient(120deg, #3a005d, #8e00b9, #5c009e);
+  height: 500px;
+  border-radius: 20px;
+  padding: 30px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Navigation */
+.top-nav {
+  display: flex;
+  gap: 30px;
+  color: #d9b3ff;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.top-nav span:hover {
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Text Content */
+.welcome {
+  color: #ffdf5e;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+h2 {
+  color: white;
+  margin-top: 10px;
+  font-size: 32px;
+}
+
+h2 span {
+  color: #e6c6ff;
+}
+
+.role {
+  color: #ff8dff;
+  font-size: 24px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.desc {
+  color: #e9d9ff;
+  width: 60%;
+  line-height: 1.6;
+}
+
+/* Buttons */
+.buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.primary {
+  background: #ff8dff;
+  border: none;
+  color: black;
+}
+
+.primary:hover {
+  transform: scale(1.07);
+}
+
+.outline {
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+}
+
+.outline:hover {
+  background: white;
+  color: #55007a;
+  transform: scale(1.07);
+}
+
+/* Avatar Image */
+.avatar {
+  width: 300px;
+  position: absolute;
+  right: 40px;
+  bottom: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Fade */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0e0c14;
+  overflow-x: hidden;
+}
+
+/* Background */
+.bg {
+  width: 100%;
+  height: 100vh;
+  background: radial-gradient(circle at top, #833fbd, #150415);
+  position: fixed;
+  top: 0;
+  z-index: -1;
+}
+
+/* Section Title */
+.section-title {
+  color: white;
+  font-size: 3rem;
+  margin: 80px 120px;
+  font-weight: 700;
+  animation: fadeIn 1.4s ease;
+}
+
+/* Arrow */
+.arrow {
+  width: 150px;
+  height: 150px;
+  border: 4px solid white;
+  border-bottom-color: transparent;
+  border-left-color: transparent;
+  border-radius: 50%;
+  transform: rotate(10deg);
+  position: absolute;
+  top: 200px;
+  left: 300px;
+  animation: arrowIn 1.6s ease;
+}
+
+@keyframes arrowIn {
+  from { opacity: 0; transform: scale(0.4) rotate(10deg); }
+  to   { opacity: 1; transform: scale(1) rotate(10deg); }
+}
+
+/* Tilted Card */
+.tilt-card {
+  width: 900px;
+  margin: auto;
+  margin-top: 0px;
+  transform: rotate(-7deg);
+  border: 5px solid rgba(255,255,255,0.5);
+  border-radius: 25px;
+  box-shadow: 0 0 35px rgba(255, 140, 255, 0.4);
+  animation: fadeUp 1.5s ease;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(50px) rotate(-7deg); }
+  to { opacity: 1; transform: translateY(0) rotate(-7deg); }
+}
+
+/* Inner Purple Card */
+.inner-card {
+  background: linear-gradient(160deg, #5e0079, #9e3cbd, #3d0055);
+  padding: 40px;
+  border-radius: 20px;
+  height: 550px;
+  display: flex;
+  gap: 30px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Avatar */
+.avatar {
+  width: 220px;
+  animation: float 3s infinite ease-in-out;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Right Text */
+.right {
+  width: 65%;
+  color: #ffeaff;
+}
+
+.right h2 {
+  font-size: 26px;
+  margin-bottom: 12px;
+}
+
+.about-text {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+/* Skills */
+.skills-title {
+  margin-top: 18px;
+  font-size: 20px;
+}
+
+.skills {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.skills span {
+  background: #c570ff;
+  padding: 8px 15px;
+  border-radius: 12px;
+  font-weight: 600;
+  color: #2c0040;
+  box-shadow: 0 0 10px rgba(255,255,255,0.3);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.skills span:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 12px white;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0 }
+  to { opacity: 1 }
+}
+
+</style>
+
+<!-- Background -->
+<div class="bg"></div>
+
+<!-- Heading -->
+<h1 class="title">My Portfolio</h1>
+<div class="arrow"></div>
+
+<!-- Mockup Container -->
+<div class="mockup">
+
+  <div class="screen">
+
+    <div class="top-nav">
+      <span>Home</span>
+      <span>Services</span>
+      <span>My Projects</span>
+      <span>Reviews</span>
+      <span>Contact</span>
+    </div>
+
+    <div class="content">
+      <p class="welcome">WELCOME TO MY WORLD ✨</p>
+      <h2>Hi, I'm <span>Sara Howari</span></h2>
+      <h3 class="role">UI & UX Designer</h3>
+
+      <p class="desc">
+        Passionate UI/UX designer, I create intuitive and visually appealing digital
+        experiences. I transform ideas into seamless designs that meet user expectations.
+      </p>
+
+      <div class="buttons">
+        <button class="btn primary">My Projects</button>
+        <button class="btn outline">Download CV</button>
+      </div>
+    </div>
+
+    <img src="https://i.ibb.co/h1HvyJV/3d-girl.png" class="avatar" />
+  </div>
+
+</div>
+
+<div class="bg"></div>
+
+<h1 class="section-title">About Me</h1>
+<div class="arrow"></div>
+
+<div class="tilt-card">
+
+  <div class="inner-card">
+
+    <div class="left">
+      <img src="https://i.ibb.co/h1HvyJV/3d-girl.png" class="avatar">
+    </div>
+
+    <div class="right">
+      <h2>About me</h2>
+
+      <p class="about-text">
+        Welcome to my portfolio! I’m Sara Howari, a passionate UI/UX designer dedicated 
+        to creating seamless and visually engaging digital experiences. With 2 years 
+        of experience, I specialize in designing intuitive interfaces that enhance 
+        usability and user satisfaction.
+      </p>
+
+      <p class="about-text">
+        My skills include wireframing, prototyping, and user research, ensuring that each 
+        design is both practical and functional. I have worked on diverse projects, 
+        including mobile apps, websites, and branding designs—always focusing on 
+        user-centered solutions that drive engagement.
+      </p>
+
+      <p class="about-text">
+        I am deeply committed to my work, investing creativity and precision into every 
+        project to ensure a unique and effective user experience.
+      </p>
+
+      <h3 class="skills-title">Skills</h3>
+      <div class="skills">
+        <span>Fz</span>
+        <span>Xd</span>
+        <span>Ai</span>
+        <span>Ps</span>
+        <span>Xd</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+<script>
+window.addEventListener("scroll", () => {
+  const mockup = document.querySelector(".mockup");
+  const rect = mockup.getBoundingClientRect();
+
+  if (rect.top < window.innerHeight - 100) {
+    mockup.style.opacity = "1";
+    mockup.style.transform = "translateY(0)";
+  }
+});
+// Glow animation on scroll
+window.addEventListener("scroll", () => {
+  const card = document.querySelector(".tilt-card");
+  const pos = card.getBoundingClientRect().top;
+
+  if (pos < window.innerHeight - 150) {
+    card.style.opacity = "1";
+  }
+});
+
+</script>

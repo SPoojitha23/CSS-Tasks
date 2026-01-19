@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Balls Animation</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f8f9fa;
+    }
+
+    .transition {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      width: 120px;
+    }
+
+    .ball1,.ball2,.ball3 {
+      width: 25px;
+      height: 25px;
+      background-color: #007bff;
+      border-radius: 50%;
+      animation: bounce 0.8s infinite ease-in-out;
+    }
+
+    @keyframes bounce {
+      0%, 80%, 100% {
+        transform: translateY(0);
+      }
+      40% {
+        transform: translateY(-30px);
+      }
+    }
+    .ball1 {
+      animation-delay: 0s;
+      background-color: #ff4757;
+    }
+
+    .ball2 {
+      animation-delay: 0.2s;
+      background-color: #ffa502;
+    }
+
+    .ball3 {
+      animation-delay: 0.4s;
+      background-color: #2ed573;
+    }
+  </style>
+</head>
+<body>
+  <div class="transition">
+    <div class="ball1"></div>
+    <div class="ball2"></div>
+    <div class="ball3"></div>
+  </div>
+</body>
+</html>
